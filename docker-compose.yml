@@ -1,0 +1,14 @@
+services:
+  web:
+    build: .
+    container_name: company-web
+    ports:
+      - "8084:80"
+
+  database:
+    image: mysql:8.0
+    container_name: company-db
+    environment:
+      MYSQL_ROOT_PASSWORD: root123
+      MYSQL_DATABASE: companydb
+
